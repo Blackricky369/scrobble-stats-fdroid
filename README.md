@@ -10,6 +10,8 @@ Last.fm statistics and scrobbler for Android. The APKs are the same reproducible
 
 <https://fdroid.link/#https://blackricky369.github.io/scrobble-stats-fdroid/repo?fingerprint=4E1AFD48F96DB5967B27342F776352A1D9CC1BBDCC3C1CEA45678EA7EC271955>
 
+**Neo Store:** on that page, tap the **“Android Deep Link”** (`fdroidrepos://…`) – Neo Store then opens the repository directly.
+
 **Or scan the QR code:**
 
 <img src="qr.png" alt="QR code to add the repository" width="220">
@@ -28,5 +30,6 @@ Updates appear automatically in your F-Droid client.
 ## Deutsch
 
 Offizielle F-Droid-Quelle von **Scrobble Stats**. Auf dem Handy den Link oben antippen oder den QR-Code
-scannen – Neo Store, F-Droid oder Droid-ify bieten dann an, die Quelle hinzuzufügen. Updates kommen danach
+scannen – F-Droid oder Droid-ify bieten dann an, die Quelle hinzuzufügen. **Neo Store:** auf der Seite hinter
+dem Link den „Android Deep Link“ (`fdroidrepos://…`) antippen. Updates kommen danach
 automatisch. Manuell: Adresse und Fingerabdruck aus der Tabelle eintragen.
