@@ -1,0 +1,24 @@
+<p><b>Scrobble Stats</b> ist eine native Android-App für Last.fm – <b>nur für Statistiken</b> (Benutzername und kostenloser API-Key genügen) oder für <b>Statistiken und Scrobbeln</b> (Web- oder Mobile-Login gleich beim ersten Start). Die komplette Scrobble-Historie wird lokal auf dem Gerät gespiegelt – alle Auswertungen funktionieren blitzschnell und offline.</p>
+<ul>
+<li>Profil mit Live-„Läuft gerade“-Banner und Kennzahlen im Vergleich zum Vorzeitraum</li>
+<li>Bubble-Chart der Top-Künstler, Hör-Verlauf, Künstler-Verteilung</li>
+<li>Schlagwortwolke deiner Genres aus Last.fm-Tags, gewichtet nach deinen Plays</li>
+<li>Genre-Profil als Netzdiagramm – im Vergleich zum Durchschnitt weltweit oder in deinem Land</li>
+<li>Hör-Rhythmus nach Uhrzeit und Wochentag, Top-Alben als Cover-Raster</li>
+<li>Ranglisten mit Suche, Sortierung und Rangänderungen (▲ ▼ NEU)</li>
+<li>Detailseiten für jeden Künstler, jedes Album und jeden Song: Verlauf, erstes und letztes Hören, Top-Songs</li>
+<li>Jahresrückblick zum Durchwischen und als Bild teilen</li>
+<li>8 Zeiträume plus beliebiger eigener Zeitraum</li>
+<li>Homescreen-Widget mit optionalem Live-Modus, Export der Historie als CSV oder JSON</li>
+<li>Andere öffentliche Last.fm-Profile ansehen, inklusive Musik-Kompatibilität</li>
+<li>Hör-Serien und Meilensteine (dein 1., 100., 1.000. Scrobble …)</li>
+<li>Deutsch und Englisch, Screenreader-Unterstützung, AMOLED-Schwarz mit 8 Akzentfarben</li>
+<li>Selbst scrobbeln (optional): Last.fm-Regel, „Läuft gerade“, Erkennung doppelter Scrobbles, Offline-Warteschlange, Player-Auswahl, automatische Korrektur</li>
+<li>♥ und Musiksteuerung im „Läuft gerade“-Banner und im Widget</li>
+<li>Song-Infos von Deezer und Last.fm sowie Auswertung der Hörprobe (Lautheit, Spitzenpegel, Bass, tiefster Ton) – einzeln schaltbar, offline gespeichert</li>
+<li>„Zuletzt gehört“ mit Suche in der ganzen Historie und „Heute vor X Jahren“</li>
+<li>Serien-Seite mit Kalender, Rekord, Prognosen, Abzeichen und optionaler Erinnerung; Wochenbericht am Sonntag</li>
+<li>Heller Modus, wählbare Zeiträume, Einstellungen sichern und wiederherstellen</li>
+</ul>
+<p>Kein eigener Server, kein Tracking, keine Google-Dienste. Die App spricht nur per HTTPS mit der offiziellen Last.fm-API und für Song-Infos und Künstlerbilder mit der öffentlichen Deezer-API – alle anderen Adressen sind gesperrt. API-Key und Session werden verschlüsselt im Android-Keystore gespeichert.</p>
+<p>Benötigt einen kostenlosen Last.fm-API-Zugang – die App erklärt beim ersten Start jeden Schritt. Dies ist keine offizielle Last.fm-App.</p>

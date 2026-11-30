@@ -1,0 +1,13 @@
+AntiFeatures:
+  NonFreeNet:
+    en-US: Depends on the proprietary Last.fm API; artist pictures and song infos come from the Deezer API.
+    de-DE: Benötigt die proprietäre Last.fm-API; Künstlerbilder und Song-Infos kommen von der Deezer-API.
+Categories:
+  - Multimedia
+License: MIT
+AuthorName: ZeroTwo
+WebSite: https://github.com/Blackricky369/scrobble-stats
+SourceCode: https://github.com/Blackricky369/scrobble-stats
+IssueTracker: https://github.com/Blackricky369/scrobble-stats/issues
+Changelog: https://github.com/Blackricky369/scrobble-stats/releases
+Donate: https://github.com/Blackricky369/scrobble-stats#support-the-project

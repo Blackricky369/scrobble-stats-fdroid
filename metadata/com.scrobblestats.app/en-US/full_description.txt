@@ -1,0 +1,24 @@
+<p><b>Scrobble Stats</b> is a native Android app for Last.fm. Use it for <b>statistics only</b> (username and a free API key are enough) or for <b>statistics and scrobbling</b> (sign in with web or mobile login right at the first start). Your complete scrobble history is mirrored locally on the device, so every chart is fast and works offline.</p>
+<ul>
+<li>Profile with a live "now playing" banner and key figures compared with the previous period</li>
+<li>Bubble chart of top artists, listening timeline, artist share donut</li>
+<li>Tag cloud of your genres from Last.fm tags, weighted by your plays</li>
+<li>Genre profile as a radar chart – compared with the average listener worldwide or in your country</li>
+<li>Listening rhythm by hour and weekday, top albums as a cover grid</li>
+<li>Rankings with search, sorting and rank changes (▲ ▼ NEW)</li>
+<li>Detail pages for every artist, album and track: history, first and last play, top tracks</li>
+<li>Year in review to swipe through and share as an image</li>
+<li>8 time ranges plus any custom date range</li>
+<li>Home screen widget with optional live mode, export of your history as CSV or JSON</li>
+<li>View other public Last.fm profiles and your music compatibility with them</li>
+<li>Listening streaks and milestones (your 1st, 100th, 1,000th scrobble …)</li>
+<li>English and German, screen reader support, AMOLED black theme with 8 accent colours</li>
+<li>Scrobble yourself (optional): Last.fm rules, now playing, duplicate detection, offline queue, player choice, auto-correct</li>
+<li>♥ and playback controls in the "now playing" banner and the widget</li>
+<li>Song infos from Deezer and Last.fm plus an analysis of the preview (loudness, peak, bass, lowest tone) – each switchable, stored offline</li>
+<li>Recently played with search across your whole history and "on this day"</li>
+<li>Streaks page with calendar, record, forecasts, badges and an optional reminder; weekly report on Sundays</li>
+<li>Light mode, choose your time ranges, back up and restore settings</li>
+</ul>
+<p>No own server, no tracking, no Google services. The app only talks to the official Last.fm API and, for song infos and artist pictures, the public Deezer API over HTTPS – every other host is blocked. API key and session are stored encrypted in the Android Keystore.</p>
+<p>Requires a free Last.fm API account – the app explains every step on first start. This is not an official Last.fm app.</p>

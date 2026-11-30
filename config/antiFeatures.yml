@@ -1,0 +1,7 @@
+NonFreeNet:
+  name:
+    en-US: Non-free network services
+    de-DE: Unfreie Netzwerkdienste
+  description:
+    en-US: This app promotes or depends entirely on a non-free network service.
+    de-DE: Diese App bewirbt einen unfreien Netzwerkdienst oder ist vollständig von ihm abhängig.

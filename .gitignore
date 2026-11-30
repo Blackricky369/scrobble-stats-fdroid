@@ -1,0 +1,6 @@
+# private – never commit (repo signing key and its passwords)
+config.yml
+keystore.p12
+*.p12
+*.jks
+tmp/
