@@ -24,12 +24,3 @@ Last.fm statistics and scrobbler for Android. The APKs are the same reproducible
 | Fingerprint (SHA-256) | `4E1AFD48F96DB5967B27342F776352A1D9CC1BBDCC3C1CEA45678EA7EC271955` |
 
 Updates appear automatically in your F-Droid client.
-
----
-
-## Deutsch
-
-Offizielle F-Droid-Quelle von **Scrobble Stats**. Auf dem Handy den Link oben antippen oder den QR-Code
-scannen – F-Droid oder Droid-ify bieten dann an, die Quelle hinzuzufügen. **Neo Store:** auf der Seite hinter
-dem Link den „Android Deep Link“ (`fdroidrepos://…`) antippen. Updates kommen danach
-automatisch. Manuell: Adresse und Fingerabdruck aus der Tabelle eintragen.
